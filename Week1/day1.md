@@ -46,7 +46,7 @@ spec:
         - containerPort: 80
 
 
-## 🔹 Shell Script — Print Date & Hostname
+## Shell Script — Print Date & Hostname
 
 #!/bin/bash
 echo "Date: $(date)"
@@ -54,7 +54,7 @@ echo "Hostname: $(hostname)"
 
 
 # Git Integration
-## 🔹 Jenkins Pipeline — Checkout Git
+## Jenkins Pipeline — Checkout Git
 You will learn how to **checkout a Git repository** and list files.
 
 pipeline {
@@ -73,7 +73,8 @@ pipeline {
     }
 }
 
-## 🔹 GitLab CI — Checkout Git
+## GitLab CI — Checkout Git
+## Day 1 editing file
 You will learn how to **checkout a Git repository in GitLab CI**.
 
 stages:
